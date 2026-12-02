@@ -1,6 +1,6 @@
 # Hi, I'm Jawad 👋
 
-Second-year student in the joint BSc in AI, Data Analytics and Management Sciences (CentraleSupélec × ESSEC), based in Paris. I speak French, English and Arabic.
+Third-year student in the joint BSc in AI, Data Analytics and Management Sciences (CentraleSupélec × ESSEC), based in Paris. I speak French, English and Arabic.
 
 ## Featured projects
 
